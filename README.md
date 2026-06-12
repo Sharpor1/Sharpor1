@@ -1,4 +1,4 @@
-# 👋 ¡Hola! Soy Marlon Agustín Elías Nilo Estefanía | Full Stack Developer Jr
+# 👋 ¡Hola! Soy Marlon Agustín Elías Nilo Estefanía | Full Stack Developer
 
 💻 Desarrollador enfocado en aplicaciones web utilizando JavaScript y Python.  
 Actualmente construyendo proyectos para mejorar mis habilidades en frontend, backend y bases de datos.
